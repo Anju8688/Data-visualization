@@ -1,0 +1,8 @@
+Project Overview:
+This project is an E-Commerce Customer Analysis Dashboard built using Python, Pandas, Dash, and Plotly. The main aim of the dashboard is to analyze customer purchasing behavior based on factors such as gender, age, product category, and purchase frequency. A sample dataset is generated to simulate real e-commerce data, which includes customer details, category types, purchase amounts, and frequency. The data is preprocessed using Pandas to calculate total spending, popular categories, and top customers.
+
+Data Visualization & Insights
+The dashboard contains multiple interactive visualizations to represent insights clearly. Bar charts and pie charts are used to show gender-wise spending and customer distribution, helping businesses understand which group contributes more to revenue. A line chart displays the purchase frequency trend, while a scatter plot shows the relationship between age and purchase amount, highlighting customer buying patterns. These visuals allow easy comparison and help identify high-value customer segments.
+
+Business Value & Conclusion
+Additional charts such as category popularity, top 10 customers by revenue, and a sunburst chart provide a deeper understanding of spending across different category types like products, food, and services. The interactive nature of Dash allows users to hover, zoom, and explore data dynamically. Overall, this dashboard helps businesses make data-driven decisions, improve customer targeting, and optimize marketing strategies based on customer behavior patterns.
